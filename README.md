@@ -1,16 +1,10 @@
-## 𝕍𝕚𝕕𝕖𝕠 ℂ𝕆𝕄ℙℝ𝔼𝕊𝕊𝕆ℝ 𝔹𝕆𝕋  
+# Telegram Video Compressor Bot (`maxiecompressbot`)
 
-## ᴍᴜʟᴛɪғᴜɴᴄᴛɪᴏɴ ǫᴜᴀʟɪᴛʏ ᴄᴏᴍᴘʀᴇssᴏʀ  
+Modernized for **Python 3.11 (Debian Bookworm)**, **modern Telethon**, `ffmpeg`, and a built-in `$PORT` healthcheck for **free container hosting** (Koyeb / Render / local Linux).
 
-### A Telegram Video CompressorBot  
+> **Note on free tiers (512 MB RAM):** Short or medium clips compress fine, while large 1080p/4K videos can hit memory limits on 512 MB free instances. For heavy encoding, run locally or on a larger VM.
 
-- it compress videos with negligible Quality change.
-- u can generate sample Compressed videos nd screenshots too.
-- u can set custom video name nd Thumbnail.
-- u can get logs videos to a channel too.
-- Coz of its Quality encode It takes little time to Compress.
-- For now i set it for maximum 5 Processes at a time.
-- Its Running Without Db so Block /ban /Broadcast Feature is currently Not available.
-
-### Fork Repo Then click on below button of ur fork repo.  
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
+## Deploy for Free (Koyeb / Render)
+1. Create a **Docker** Web Service pointing to this repo (`Dockerfile` included).
+2. Set environment variables (`API_ID`, `API_HASH`, `BOT_TOKEN`, `AUTH`, etc. from `app.json`).
+3. Deploy!
